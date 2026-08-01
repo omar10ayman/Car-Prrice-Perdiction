@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Price Predictor</title>
+
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Welcome to Car Price Predictor</h1>
+
+      <p>
+        This app predicts the price of a car you want to sell. Fill the details
+        below.
+      </p>
+
+      <form id="predict-form">
+        <label>Company</label>
+        <select id="company">
+          {% for company in companies %}
+          <option value="{{ company }}">{{ company }}</option>
+          {% endfor %}
+        </select>
+
+        <label>Car Model</label>
+
+        <select id="name">
+          {% for model in car_models %}
+          <option value="{{ model }}">{{ model }}</option>
+          {% endfor %}
+        </select>
+
+        <label>Year</label>
+
+        <select id="year">
+          {% for year in years %}
+          <option value="{{ year }}">{{ year }}</option>
+          {% endfor %}
+        </select>
+
+        <label>Fuel Type</label>
+
+        <select id="fuel">
+          {% for fuel in fuel_types %}
+          <option value="{{ fuel }}">{{ fuel }}</option>
+          {% endfor %}
+        </select>
+
+        <label>Kilometers Driven</label>
+
+        <input type="number" id="kms" placeholder="50000" />
+
+        <button type="submit">Predict Price</button>
+      </form>
+
+      <div id="result"></div>
+    </div>
+
+    <script src="../static/script.js"></script>
+  </body>
+</html>
