@@ -62,6 +62,40 @@ The preprocessing pipeline includes:
 - Scikit-Learn Pipeline
 
 ---
+---
+
+## 📈 Data Analysis
+
+Exploratory Data Analysis (EDA) was performed before training the model.
+
+The analysis included:
+
+- Company distribution
+- Fuel type distribution
+- Manufacturing year analysis
+- Price distribution
+- Kilometers driven distribution
+- Correlation Matrix
+- Scatter plots between numerical features
+- Outlier detection and removal
+
+---
+
+## 🧹 Data Cleaning
+
+The dataset was cleaned before training by performing:
+
+- Removing invalid price values
+- Converting Price to Integer
+- Converting Year to Integer
+- Converting Kilometers Driven to Integer
+- Removing missing values
+- Removing duplicated records
+- Cleaning car names
+- Removing brand names from the Name column
+- Removing unrealistic outliers
+
+---
 
 ## 🤖 Machine Learning Models
 
