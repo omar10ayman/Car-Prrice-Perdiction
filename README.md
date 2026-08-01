@@ -212,11 +212,11 @@ and receive an estimated selling price.
 
 AI Engineer | Machine Learning | Deep Learning
 
-GitHub:
-https://github.com/yourusername
+Kaggle:
+https://www.kaggle.com/omarmohamedayman
 
 LinkedIn:
-https://linkedin.com/in/yourprofile
+www.linkedin.com/in/omar-mohamed-ayman
 
 ---
 
